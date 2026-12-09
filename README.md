@@ -2,19 +2,19 @@
 
 I'm a Product Owner in St. Louis who also writes code. At work I own the backlogs for three development teams on a B2B SaaS learning platform, and I stay close to the build: I design the product and UX flows, prototype features before they go into development, and work through the build with our engineers.
 
-Outside of work I program for fun. I build audio plugins (AU and VST3) in C++ with JUCE, plus desktop apps in Electron. I use Claude Code almost every day, and the two repos below are how I've set it up to run like a team.
+Outside of work I program for fun. I build audio plugins (AU and VST3) in C++ with JUCE, plus desktop apps in Electron. I use agentic development almost every day, and the two repos below are how I've set it up to run like a team.
 
 ### Featured
 
 **[claude-code-team-playbook](https://github.com/carter-hanford/claude-code-team-playbook)**<br>
-How I run five Claude Code sessions as a standing team. Each session owns a lane, they coordinate through shared contract files, work moves through numbered gates, and nothing ships until I sign off. Includes the lessons that shaped it and templates to start your own. All 5 teams can work autonomously and delegate tasks to one another.
+How I run five AI agent sessions as a standing team, currently on Claude Code. Each agent owns a lane, they coordinate through shared contract files, work moves through numbered gates, and nothing ships until I sign off. Includes the lessons that shaped it and templates to start your own. All 5 agents can work autonomously and delegate tasks to one another.
 
 **[claude-context-library](https://github.com/carter-hanford/claude-context-library)**<br>
-A personal knowledge base for myself built on a Claude agent. My raw notes go in, a cited wiki comes out, and every claim traces back to the file it came from. Comes with an Electron app that shows the library live and runs the ingest through headless Claude Code.
+A personal knowledge base for myself built on an AI agent. My raw notes go in, a cited wiki comes out, and every claim traces back to the file it came from. Comes with an Electron app that shows the library live and runs the agent's ingest headless in the background.
 
 ### Tools I use
 
-C++ and JUCE · JavaScript and Electron · Python and R · Git and GitHub Actions · Claude Code · Azure DevOps and Jira
+C++ and JUCE · JavaScript and Electron · Python and R · Git and GitHub Actions · Agentic development with Claude Code · Azure DevOps and Jira
 
 ### Before product
 
