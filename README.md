@@ -2,7 +2,7 @@
 
 I'm a Product Owner in St. Louis who also writes code. At work I own the backlogs for three development teams on a B2B SaaS learning platform, and I stay close to the build: I design the product and UX flows, prototype features before they go into development, and work through the build with our engineers.
 
-Outside of work I program for fun. I build audio plugins (AU and VST3) in C++ with JUCE, plus desktop apps in Electron. I use agentic development almost every day, and the two repos below are how I've set it up to run like a team.
+Outside of work I program for fun. I build audio plugins (AU and VST3) in C++ with JUCE, plus desktop apps in Electron. I use agentic development almost every day, and the repos below are how I've set it up to run like a team.
 
 ### Featured
 
@@ -11,6 +11,9 @@ How I run five AI agent sessions as a standing team, currently on Claude Code. E
 
 **[claude-context-library](https://github.com/carter-hanford/claude-context-library)**<br>
 A personal knowledge base for myself built on an AI agent. My raw notes go in, a cited wiki comes out, and every claim traces back to the file it came from. Comes with an Electron app that shows the library live and runs the agent's ingest headless in the background.
+
+**[engineering-agent-dossier](https://github.com/carter-hanford/engineering-agent-dossier)**<br>
+The rulebook my AI teammates follow on big projects that run across web, desktop and phone. Who has the final say, who owns which part, how work gets checked in small fast steps, and how a bug gets fixed once instead of once per device. Plain-language figures and a short explainer video up top, full detail and templates for engineers below.
 
 ### Tools I use
 
