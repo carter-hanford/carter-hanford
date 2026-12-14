@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Carter Hanford, Product Owner in St. Louis" width="100%">
+<img src="banner.png" alt="Carter Hanford, Product Owner for AI products and AI agent teams" width="100%">
 
 I'm a Product Owner in St. Louis who also writes code. At work I own the backlogs for three development teams on a B2B SaaS learning platform, and I stay close to the build: I design the product and UX flows, prototype features before they go into development, and work through the build with our engineers.
 
@@ -17,7 +17,7 @@ The rulebook my AI teammates follow on big projects that run across web, desktop
 
 ### Tools I use
 
-C++ and JUCE · JavaScript and Electron · Python and R · Git and GitHub Actions · Agentic development with Claude Code · Azure DevOps and Jira
+Agentic development with Claude Code · C++ and JUCE · JavaScript and Electron · Python and R · Git and GitHub Actions · Azure DevOps and Jira
 
 ### Before product
 
